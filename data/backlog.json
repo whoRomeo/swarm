@@ -5,17 +5,18 @@
     "name": "rea",
     "full_name": "morluto/rea",
     "url": "https://github.com/morluto/rea",
-    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
-    "stars": 490155,
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "stars": 490476,
     "language": "TypeScript",
     "created_at": "2026-04-14T00:51:32Z",
     "profit_potential": {
-      "score": 4,
+      "score": 6,
       "reasons": [
-        "High stars (490155)",
+        "High stars (490476)",
+        "Solves concrete problem",
         "Actively maintained"
       ],
-      "verdict": "MEDIUM"
+      "verdict": "HIGH"
     },
     "product_idea": [
       {
@@ -39,7 +40,7 @@
       {
         "type": "video",
         "title": "This rea Project is INSANE (GitHub Trending)",
-        "description": "Showcasing rea - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari. This project has 490155 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing rea - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari. This project has 490476 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -59,7 +60,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:10.820746"
+    "timestamp": "2026-12-05T23:34:07.992099"
   },
   {
     "type": "github_repo",
@@ -68,13 +69,13 @@
     "full_name": "openclaw/openclaw",
     "url": "https://github.com/openclaw/openclaw",
     "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-    "stars": 395663,
+    "stars": 395697,
     "language": "TypeScript",
     "created_at": "2025-11-24T10:16:47Z",
     "profit_potential": {
       "score": 6,
       "reasons": [
-        "High stars (395663)",
+        "High stars (395697)",
         "Solves concrete problem",
         "Actively maintained"
       ],
@@ -102,7 +103,7 @@
       {
         "type": "video",
         "title": "This openclaw Project is INSANE (GitHub Trending)",
-        "description": "Showcasing openclaw - The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e . This project has 395663 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing openclaw - The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e . This project has 395697 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -122,7 +123,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:10.820770"
+    "timestamp": "2026-12-05T23:34:07.992134"
   },
   {
     "type": "github_repo",
@@ -131,13 +132,13 @@
     "full_name": "obra/superpowers",
     "url": "https://github.com/obra/superpowers",
     "description": "An agentic skills framework & software development methodology that works.",
-    "stars": 333115,
+    "stars": 333301,
     "language": "Shell",
     "created_at": "2025-10-09T19:45:18Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (333115)",
+        "High stars (333301)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -164,7 +165,7 @@
       {
         "type": "video",
         "title": "This superpowers Project is INSANE (GitHub Trending)",
-        "description": "Showcasing superpowers - An agentic skills framework & software development methodology that works.. This project has 333115 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing superpowers - An agentic skills framework & software development methodology that works.. This project has 333301 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -184,7 +185,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:10.820777"
+    "timestamp": "2026-12-05T23:34:07.992146"
   },
   {
     "type": "github_repo",
@@ -193,13 +194,13 @@
     "full_name": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
     "description": "The agent that grows with you",
-    "stars": 268475,
+    "stars": 268555,
     "language": "Python",
     "created_at": "2025-07-22T22:22:28Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (268475)",
+        "High stars (268555)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -226,7 +227,7 @@
       {
         "type": "video",
         "title": "This hermes-agent Project is INSANE (GitHub Trending)",
-        "description": "Showcasing hermes-agent - The agent that grows with you. This project has 268475 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing hermes-agent - The agent that grows with you. This project has 268555 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -246,7 +247,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:10.820784"
+    "timestamp": "2026-12-05T23:34:07.992157"
   },
   {
     "type": "github_repo",
@@ -255,13 +256,13 @@
     "full_name": "firecrawl/firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "stars": 217057,
+    "stars": 217234,
     "language": "TypeScript",
     "created_at": "2024-04-15T21:02:29Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (217057)",
+        "High stars (217234)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -288,7 +289,7 @@
       {
         "type": "video",
         "title": "This firecrawl Project is INSANE (GitHub Trending)",
-        "description": "Showcasing firecrawl - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to th. This project has 217057 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing firecrawl - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to th. This project has 217234 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -308,7 +309,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:10.820793"
+    "timestamp": "2026-12-05T23:34:07.992172"
   },
   {
     "type": "github_repo",
@@ -317,13 +318,13 @@
     "full_name": "n8n-io/n8n",
     "url": "https://github.com/n8n-io/n8n",
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-    "stars": 213174,
+    "stars": 213200,
     "language": "TypeScript",
     "created_at": "2019-06-22T09:24:21Z",
     "profit_potential": {
       "score": 6,
       "reasons": [
-        "High stars (213174)",
+        "High stars (213200)",
         "Solves concrete problem",
         "Actively maintained"
       ],
@@ -351,7 +352,7 @@
       {
         "type": "video",
         "title": "This n8n Project is INSANE (GitHub Trending)",
-        "description": "Showcasing n8n - Fair-code workflow automation platform with native AI capabilities. Combine visual building with cus. This project has 213174 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing n8n - Fair-code workflow automation platform with native AI capabilities. Combine visual building with cus. This project has 213200 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -371,7 +372,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:10.820800"
+    "timestamp": "2026-12-05T23:34:07.992184"
   },
   {
     "type": "github_repo",
@@ -380,13 +381,13 @@
     "full_name": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 205200,
+    "stars": 205399,
     "language": "JavaScript",
     "created_at": "2026-06-12T00:52:37Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (205200)",
+        "High stars (205399)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -413,7 +414,7 @@
       {
         "type": "video",
         "title": "This ponytail Project is INSANE (GitHub Trending)",
-        "description": "Showcasing ponytail - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you nev. This project has 205200 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing ponytail - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you nev. This project has 205399 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -433,7 +434,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:10.820806"
+    "timestamp": "2026-12-05T23:34:07.992195"
   },
   {
     "type": "github_repo",
@@ -442,13 +443,13 @@
     "full_name": "Significant-Gravitas/AutoGPT",
     "url": "https://github.com/Significant-Gravitas/AutoGPT",
     "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-    "stars": 188288,
+    "stars": 188292,
     "language": "Python",
     "created_at": "2023-03-16T09:21:07Z",
     "profit_potential": {
       "score": 6,
       "reasons": [
-        "High stars (188288)",
+        "High stars (188292)",
         "Solves concrete problem",
         "Actively maintained"
       ],
@@ -476,7 +477,7 @@
       {
         "type": "video",
         "title": "This AutoGPT Project is INSANE (GitHub Trending)",
-        "description": "Showcasing AutoGPT - AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed. This project has 188288 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing AutoGPT - AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed. This project has 188292 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -496,7 +497,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:10.820818"
+    "timestamp": "2026-12-05T23:34:07.992215"
   },
   {
     "type": "github_repo",
@@ -505,13 +506,13 @@
     "full_name": "f/prompts.chat",
     "url": "https://github.com/f/prompts.chat",
     "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organization with complete privacy.",
-    "stars": 179314,
+    "stars": 179318,
     "language": "MDX",
     "created_at": "2022-12-05T13:54:13Z",
     "profit_potential": {
       "score": 6,
       "reasons": [
-        "High stars (179314)",
+        "High stars (179318)",
         "Has commercial signals",
         "Actively maintained"
       ],
@@ -539,7 +540,7 @@
       {
         "type": "video",
         "title": "This prompts.chat Project is INSANE (GitHub Trending)",
-        "description": "Showcasing prompts.chat - f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op. This project has 179314 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing prompts.chat - f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op. This project has 179318 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -559,7 +560,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:10.820832"
+    "timestamp": "2026-12-05T23:34:07.992231"
   },
   {
     "type": "github_repo",
@@ -568,13 +569,13 @@
     "full_name": "msitarzewski/agency-agents",
     "url": "https://github.com/msitarzewski/agency-agents",
     "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-    "stars": 173215,
+    "stars": 173261,
     "language": "Shell",
     "created_at": "2025-10-13T12:12:29Z",
     "profit_potential": {
       "score": 6,
       "reasons": [
-        "High stars (173215)",
+        "High stars (173261)",
         "Has commercial signals",
         "Actively maintained"
       ],
@@ -602,7 +603,7 @@
       {
         "type": "video",
         "title": "This agency-agents Project is INSANE (GitHub Trending)",
-        "description": "Showcasing agency-agents - A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whi. This project has 173215 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing agency-agents - A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whi. This project has 173261 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -622,7 +623,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:10.820843"
+    "timestamp": "2026-12-05T23:34:07.992246"
   },
   {
     "type": "github_repo",
@@ -630,17 +631,18 @@
     "name": "rea",
     "full_name": "morluto/rea",
     "url": "https://github.com/morluto/rea",
-    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
-    "stars": 490155,
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "stars": 490476,
     "language": "TypeScript",
     "created_at": "2026-04-14T00:51:32Z",
     "profit_potential": {
-      "score": 4,
+      "score": 6,
       "reasons": [
-        "High stars (490155)",
+        "High stars (490476)",
+        "Solves concrete problem",
         "Actively maintained"
       ],
-      "verdict": "MEDIUM"
+      "verdict": "HIGH"
     },
     "product_idea": [
       {
@@ -664,7 +666,7 @@
       {
         "type": "video",
         "title": "This rea Project is INSANE (GitHub Trending)",
-        "description": "Showcasing rea - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari. This project has 490155 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing rea - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari. This project has 490476 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -684,7 +686,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.351355"
+    "timestamp": "2026-12-05T23:34:08.532550"
   },
   {
     "type": "github_repo",
@@ -693,13 +695,13 @@
     "full_name": "freeCodeCamp/freeCodeCamp",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-    "stars": 459941,
+    "stars": 459951,
     "language": "TypeScript",
     "created_at": "2014-12-24T17:49:19Z",
     "profit_potential": {
       "score": 6,
       "reasons": [
-        "High stars (459941)",
+        "High stars (459951)",
         "Has commercial signals",
         "Actively maintained"
       ],
@@ -727,7 +729,7 @@
       {
         "type": "video",
         "title": "This freeCodeCamp Project is INSANE (GitHub Trending)",
-        "description": "Showcasing freeCodeCamp - freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer scienc. This project has 459941 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing freeCodeCamp - freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer scienc. This project has 459951 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -747,7 +749,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.351373"
+    "timestamp": "2026-12-05T23:34:08.532569"
   },
   {
     "type": "github_repo",
@@ -756,13 +758,13 @@
     "full_name": "donnemartin/system-design-primer",
     "url": "https://github.com/donnemartin/system-design-primer",
     "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-    "stars": 379380,
+    "stars": 379422,
     "language": "Python",
     "created_at": "2017-02-26T16:15:28Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (379380)",
+        "High stars (379422)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -789,7 +791,7 @@
       {
         "type": "video",
         "title": "This system-design-primer Project is INSANE (GitHub Trending)",
-        "description": "Showcasing system-design-primer - Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashc. This project has 379380 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing system-design-primer - Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashc. This project has 379422 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -809,7 +811,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.351379"
+    "timestamp": "2026-12-05T23:34:08.532579"
   },
   {
     "type": "github_repo",
@@ -818,13 +820,13 @@
     "full_name": "vinta/awesome-python",
     "url": "https://github.com/vinta/awesome-python",
     "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-    "stars": 338101,
+    "stars": 338170,
     "language": "Python",
     "created_at": "2014-06-27T21:00:06Z",
     "profit_potential": {
       "score": 6,
       "reasons": [
-        "High stars (338101)",
+        "High stars (338170)",
         "Solves concrete problem",
         "Actively maintained"
       ],
@@ -852,7 +854,7 @@
       {
         "type": "video",
         "title": "This awesome-python Project is INSANE (GitHub Trending)",
-        "description": "Showcasing awesome-python - The definitive list that answers \"I want to do X in Python, which tool should I use?\". This project has 338101 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing awesome-python - The definitive list that answers \"I want to do X in Python, which tool should I use?\". This project has 338170 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -872,7 +874,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.351383"
+    "timestamp": "2026-12-05T23:34:08.532587"
   },
   {
     "type": "github_repo",
@@ -881,13 +883,13 @@
     "full_name": "practical-tutorials/project-based-learning",
     "url": "https://github.com/practical-tutorials/project-based-learning",
     "description": "Curated list of project-based tutorials",
-    "stars": 291055,
+    "stars": 291078,
     "language": "Python",
     "created_at": "2017-04-12T05:07:46Z",
     "profit_potential": {
       "score": 6,
       "reasons": [
-        "High stars (291055)",
+        "High stars (291078)",
         "Has commercial signals",
         "Actively maintained"
       ],
@@ -915,7 +917,7 @@
       {
         "type": "video",
         "title": "This project-based-learning Project is INSANE (GitHub Trending)",
-        "description": "Showcasing project-based-learning - Curated list of project-based tutorials. This project has 291055 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing project-based-learning - Curated list of project-based tutorials. This project has 291078 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -935,7 +937,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.351387"
+    "timestamp": "2026-12-05T23:34:08.532595"
   },
   {
     "type": "github_repo",
@@ -944,13 +946,13 @@
     "full_name": "react/react",
     "url": "https://github.com/react/react",
     "description": "The library for web and native user interfaces.",
-    "stars": 252421,
+    "stars": 252430,
     "language": "JavaScript",
     "created_at": "2013-05-24T16:15:54Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (252421)",
+        "High stars (252430)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -977,7 +979,7 @@
       {
         "type": "video",
         "title": "This react Project is INSANE (GitHub Trending)",
-        "description": "Showcasing react - The library for web and native user interfaces.. This project has 252421 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing react - The library for web and native user interfaces.. This project has 252430 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -997,7 +999,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.351391"
+    "timestamp": "2026-12-05T23:34:08.532603"
   },
   {
     "type": "github_repo",
@@ -1006,13 +1008,13 @@
     "full_name": "TheAlgorithms/Python",
     "url": "https://github.com/TheAlgorithms/Python",
     "description": "All Algorithms implemented in Python",
-    "stars": 226646,
+    "stars": 226650,
     "language": "Python",
     "created_at": "2016-07-16T09:44:01Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (226646)",
+        "High stars (226650)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -1039,7 +1041,7 @@
       {
         "type": "video",
         "title": "This Python Project is INSANE (GitHub Trending)",
-        "description": "Showcasing Python - All Algorithms implemented in Python. This project has 226646 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing Python - All Algorithms implemented in Python. This project has 226650 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1059,7 +1061,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.351395"
+    "timestamp": "2026-12-05T23:34:08.532610"
   },
   {
     "type": "github_repo",
@@ -1068,13 +1070,13 @@
     "full_name": "yt-dlp/yt-dlp",
     "url": "https://github.com/yt-dlp/yt-dlp",
     "description": "A feature-rich command-line audio/video downloader",
-    "stars": 213062,
+    "stars": 213178,
     "language": "Python",
     "created_at": "2020-10-26T04:22:55Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (213062)",
+        "High stars (213178)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -1101,7 +1103,7 @@
       {
         "type": "video",
         "title": "This yt-dlp Project is INSANE (GitHub Trending)",
-        "description": "Showcasing yt-dlp - A feature-rich command-line audio/video downloader. This project has 213062 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing yt-dlp - A feature-rich command-line audio/video downloader. This project has 213178 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1121,7 +1123,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.351399"
+    "timestamp": "2026-12-05T23:34:08.532619"
   },
   {
     "type": "github_repo",
@@ -1130,13 +1132,13 @@
     "full_name": "vuejs/vue",
     "url": "https://github.com/vuejs/vue",
     "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
-    "stars": 211887,
+    "stars": 211889,
     "language": "TypeScript",
     "created_at": "2013-07-29T03:24:51Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (211887)",
+        "High stars (211889)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -1163,7 +1165,7 @@
       {
         "type": "video",
         "title": "This vue Project is INSANE (GitHub Trending)",
-        "description": "Showcasing vue - This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core. This project has 211887 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing vue - This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core. This project has 211889 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1183,7 +1185,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.351404"
+    "timestamp": "2026-12-05T23:34:08.532627"
   },
   {
     "type": "github_repo",
@@ -1192,13 +1194,13 @@
     "full_name": "tensorflow/tensorflow",
     "url": "https://github.com/tensorflow/tensorflow",
     "description": "An Open Source Machine Learning Framework for Everyone",
-    "stars": 201388,
+    "stars": 201395,
     "language": "C++",
     "created_at": "2015-11-07T01:19:20Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (201388)",
+        "High stars (201395)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -1225,7 +1227,7 @@
       {
         "type": "video",
         "title": "This tensorflow Project is INSANE (GitHub Trending)",
-        "description": "Showcasing tensorflow - An Open Source Machine Learning Framework for Everyone. This project has 201388 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing tensorflow - An Open Source Machine Learning Framework for Everyone. This project has 201395 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1245,7 +1247,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.351408"
+    "timestamp": "2026-12-05T23:34:08.532635"
   },
   {
     "type": "github_repo",
@@ -1254,13 +1256,13 @@
     "full_name": "codecrafters-io/build-your-own-x",
     "url": "https://github.com/codecrafters-io/build-your-own-x",
     "description": "Master programming by recreating your favorite technologies from scratch.",
-    "stars": 567553,
+    "stars": 567617,
     "language": "Markdown",
     "created_at": "2018-05-09T12:03:18Z",
     "profit_potential": {
       "score": 6,
       "reasons": [
-        "High stars (567553)",
+        "High stars (567617)",
         "Has commercial signals",
         "Actively maintained"
       ],
@@ -1288,7 +1290,7 @@
       {
         "type": "video",
         "title": "This build-your-own-x Project is INSANE (GitHub Trending)",
-        "description": "Showcasing build-your-own-x - Master programming by recreating your favorite technologies from scratch.. This project has 567553 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing build-your-own-x - Master programming by recreating your favorite technologies from scratch.. This project has 567617 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1308,7 +1310,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.906406"
+    "timestamp": "2026-12-05T23:34:09.078023"
   },
   {
     "type": "github_repo",
@@ -1317,13 +1319,13 @@
     "full_name": "sindresorhus/awesome",
     "url": "https://github.com/sindresorhus/awesome",
     "description": "\ud83d\ude0e Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-    "stars": 547911,
+    "stars": 548064,
     "language": null,
     "created_at": "2014-07-11T13:42:37Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (547911)",
+        "High stars (548064)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -1350,7 +1352,7 @@
       {
         "type": "video",
         "title": "This awesome Project is INSANE (GitHub Trending)",
-        "description": "Showcasing awesome - \ud83d\ude0e Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled . This project has 547911 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing awesome - \ud83d\ude0e Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled . This project has 548064 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1370,7 +1372,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.906440"
+    "timestamp": "2026-12-05T23:34:09.078048"
   },
   {
     "type": "github_repo",
@@ -1379,13 +1381,13 @@
     "full_name": "public-apis/public-apis",
     "url": "https://github.com/public-apis/public-apis",
     "description": "A collective list of free APIs",
-    "stars": 503058,
+    "stars": 503115,
     "language": "Python",
     "created_at": "2016-03-20T23:49:42Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (503058)",
+        "High stars (503115)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -1412,7 +1414,7 @@
       {
         "type": "video",
         "title": "This public-apis Project is INSANE (GitHub Trending)",
-        "description": "Showcasing public-apis - A collective list of free APIs. This project has 503058 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing public-apis - A collective list of free APIs. This project has 503115 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1432,7 +1434,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.906445"
+    "timestamp": "2026-12-05T23:34:09.078058"
   },
   {
     "type": "github_repo",
@@ -1440,17 +1442,18 @@
     "name": "rea",
     "full_name": "morluto/rea",
     "url": "https://github.com/morluto/rea",
-    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
-    "stars": 490155,
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+    "stars": 490476,
     "language": "TypeScript",
     "created_at": "2026-04-14T00:51:32Z",
     "profit_potential": {
-      "score": 4,
+      "score": 6,
       "reasons": [
-        "High stars (490155)",
+        "High stars (490476)",
+        "Solves concrete problem",
         "Actively maintained"
       ],
-      "verdict": "MEDIUM"
+      "verdict": "HIGH"
     },
     "product_idea": [
       {
@@ -1474,7 +1477,7 @@
       {
         "type": "video",
         "title": "This rea Project is INSANE (GitHub Trending)",
-        "description": "Showcasing rea - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari. This project has 490155 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing rea - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari. This project has 490476 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1494,7 +1497,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.906453"
+    "timestamp": "2026-12-05T23:34:09.078068"
   },
   {
     "type": "github_repo",
@@ -1503,13 +1506,13 @@
     "full_name": "freeCodeCamp/freeCodeCamp",
     "url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-    "stars": 459941,
+    "stars": 459951,
     "language": "TypeScript",
     "created_at": "2014-12-24T17:49:19Z",
     "profit_potential": {
       "score": 6,
       "reasons": [
-        "High stars (459941)",
+        "High stars (459951)",
         "Has commercial signals",
         "Actively maintained"
       ],
@@ -1537,7 +1540,7 @@
       {
         "type": "video",
         "title": "This freeCodeCamp Project is INSANE (GitHub Trending)",
-        "description": "Showcasing freeCodeCamp - freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer scienc. This project has 459941 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing freeCodeCamp - freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer scienc. This project has 459951 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1557,7 +1560,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.906458"
+    "timestamp": "2026-12-05T23:34:09.078076"
   },
   {
     "type": "github_repo",
@@ -1566,13 +1569,13 @@
     "full_name": "EbookFoundation/free-programming-books",
     "url": "https://github.com/EbookFoundation/free-programming-books",
     "description": ":books: Freely available programming books",
-    "stars": 403253,
+    "stars": 403271,
     "language": "Python",
     "created_at": "2013-10-11T06:50:37Z",
     "profit_potential": {
       "score": 6,
       "reasons": [
-        "High stars (403253)",
+        "High stars (403271)",
         "Has commercial signals",
         "Actively maintained"
       ],
@@ -1600,7 +1603,7 @@
       {
         "type": "video",
         "title": "This free-programming-books Project is INSANE (GitHub Trending)",
-        "description": "Showcasing free-programming-books - :books: Freely available programming books. This project has 403253 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing free-programming-books - :books: Freely available programming books. This project has 403271 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1620,7 +1623,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.906463"
+    "timestamp": "2026-12-05T23:34:09.078085"
   },
   {
     "type": "github_repo",
@@ -1629,13 +1632,13 @@
     "full_name": "openclaw/openclaw",
     "url": "https://github.com/openclaw/openclaw",
     "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-    "stars": 395663,
+    "stars": 395697,
     "language": "TypeScript",
     "created_at": "2025-11-24T10:16:47Z",
     "profit_potential": {
       "score": 6,
       "reasons": [
-        "High stars (395663)",
+        "High stars (395697)",
         "Solves concrete problem",
         "Actively maintained"
       ],
@@ -1663,7 +1666,7 @@
       {
         "type": "video",
         "title": "This openclaw Project is INSANE (GitHub Trending)",
-        "description": "Showcasing openclaw - The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e . This project has 395663 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing openclaw - The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e . This project has 395697 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1683,7 +1686,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.906469"
+    "timestamp": "2026-12-05T23:34:09.078094"
   },
   {
     "type": "github_repo",
@@ -1692,13 +1695,13 @@
     "full_name": "donnemartin/system-design-primer",
     "url": "https://github.com/donnemartin/system-design-primer",
     "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-    "stars": 379380,
+    "stars": 379422,
     "language": "Python",
     "created_at": "2017-02-26T16:15:28Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (379380)",
+        "High stars (379422)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -1725,7 +1728,7 @@
       {
         "type": "video",
         "title": "This system-design-primer Project is INSANE (GitHub Trending)",
-        "description": "Showcasing system-design-primer - Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashc. This project has 379380 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing system-design-primer - Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashc. This project has 379422 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1745,7 +1748,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.906475"
+    "timestamp": "2026-12-05T23:34:09.078103"
   },
   {
     "type": "github_repo",
@@ -1754,13 +1757,13 @@
     "full_name": "nilbuild/developer-roadmap",
     "url": "https://github.com/nilbuild/developer-roadmap",
     "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-    "stars": 373342,
+    "stars": 373359,
     "language": "TypeScript",
     "created_at": "2017-03-15T13:45:52Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (373342)",
+        "High stars (373359)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -1787,7 +1790,7 @@
       {
         "type": "video",
         "title": "This developer-roadmap Project is INSANE (GitHub Trending)",
-        "description": "Showcasing developer-roadmap - Interactive roadmaps, guides and other educational content to help developers grow in their careers.. This project has 373342 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing developer-roadmap - Interactive roadmaps, guides and other educational content to help developers grow in their careers.. This project has 373359 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1807,7 +1810,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.906483"
+    "timestamp": "2026-12-05T23:34:09.078114"
   },
   {
     "type": "github_repo",
@@ -1816,13 +1819,13 @@
     "full_name": "jwasham/coding-interview-university",
     "url": "https://github.com/jwasham/coding-interview-university",
     "description": "A complete computer science study plan to become a software engineer.",
-    "stars": 365405,
+    "stars": 365410,
     "language": null,
     "created_at": "2016-06-06T02:34:12Z",
     "profit_potential": {
       "score": 4,
       "reasons": [
-        "High stars (365405)",
+        "High stars (365410)",
         "Actively maintained"
       ],
       "verdict": "MEDIUM"
@@ -1849,7 +1852,7 @@
       {
         "type": "video",
         "title": "This coding-interview-university Project is INSANE (GitHub Trending)",
-        "description": "Showcasing coding-interview-university - A complete computer science study plan to become a software engineer.. This project has 365405 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+        "description": "Showcasing coding-interview-university - A complete computer science study plan to become a software engineer.. This project has 365410 stars and is trending on GitHub. Let me show you why it's worth your attention.",
         "format": "showcase/review",
         "duration_estimate": "5-8 minutes",
         "monetization": [
@@ -1869,7 +1872,7 @@
         ]
       }
     ],
-    "timestamp": "2026-12-05T14:50:11.906488"
+    "timestamp": "2026-12-05T23:34:09.078122"
   },
   {
     "type": "web_trend",
@@ -1887,7 +1890,7 @@
       "AI Agent Starter Course ($99)",
       "Custom AI Agent Building Service"
     ],
-    "timestamp": "2026-12-05T14:50:11.907406"
+    "timestamp": "2026-12-05T23:34:09.079135"
   },
   {
     "type": "web_trend",
@@ -1905,7 +1908,7 @@
       "Business Automation Audit ($99 one-time)",
       "Pre-built Automation Workflows"
     ],
-    "timestamp": "2026-12-05T14:50:11.907410"
+    "timestamp": "2026-12-05T23:34:09.079142"
   },
   {
     "type": "web_trend",
@@ -1923,6 +1926,6 @@
       "CLI Tool Collection ($29)",
       "IDE Extension Template"
     ],
-    "timestamp": "2026-12-05T14:50:11.907410"
+    "timestamp": "2026-12-05T23:34:09.079145"
   }
 ]

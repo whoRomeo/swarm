@@ -12,17 +12,18 @@
       "name": "rea",
       "full_name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
-      "stars": 490155,
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 490476,
       "language": "TypeScript",
       "created_at": "2026-04-14T00:51:32Z",
       "profit_potential": {
-        "score": 4,
+        "score": 6,
         "reasons": [
-          "High stars (490155)",
+          "High stars (490476)",
+          "Solves concrete problem",
           "Actively maintained"
         ],
-        "verdict": "MEDIUM"
+        "verdict": "HIGH"
       },
       "product_idea": [
         {
@@ -46,7 +47,7 @@
         {
           "type": "video",
           "title": "This rea Project is INSANE (GitHub Trending)",
-          "description": "Showcasing rea - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari. This project has 490155 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+          "description": "Showcasing rea - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari. This project has 490476 stars and is trending on GitHub. Let me show you why it's worth your attention.",
           "format": "showcase/review",
           "duration_estimate": "5-8 minutes",
           "monetization": [
@@ -66,11 +67,11 @@
           ]
         }
       ],
-      "timestamp": "2026-12-05T14:50:10.820746"
+      "timestamp": "2026-12-05T23:34:07.992099"
     },
     "status": "listed",
     "listing_url": null,
-    "created_at": "2026-12-05T14:50:11.909664",
+    "created_at": "2026-12-05T23:34:09.082933",
     "files_directory": "products/product_13"
   },
   {
@@ -87,13 +88,13 @@
       "full_name": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-      "stars": 395663,
+      "stars": 395697,
       "language": "TypeScript",
       "created_at": "2025-11-24T10:16:47Z",
       "profit_potential": {
         "score": 6,
         "reasons": [
-          "High stars (395663)",
+          "High stars (395697)",
           "Solves concrete problem",
           "Actively maintained"
         ],
@@ -121,7 +122,7 @@
         {
           "type": "video",
           "title": "This openclaw Project is INSANE (GitHub Trending)",
-          "description": "Showcasing openclaw - The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e . This project has 395663 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+          "description": "Showcasing openclaw - The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e . This project has 395697 stars and is trending on GitHub. Let me show you why it's worth your attention.",
           "format": "showcase/review",
           "duration_estimate": "5-8 minutes",
           "monetization": [
@@ -141,11 +142,11 @@
           ]
         }
       ],
-      "timestamp": "2026-12-05T14:50:10.820770"
+      "timestamp": "2026-12-05T23:34:07.992134"
     },
     "status": "listed",
     "listing_url": null,
-    "created_at": "2026-12-05T14:50:11.909971",
+    "created_at": "2026-12-05T23:34:09.083248",
     "files_directory": "products/product_14"
   }
 ]
