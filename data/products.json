@@ -13,13 +13,13 @@
       "full_name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 498516,
+      "stars": 499520,
       "language": "TypeScript",
       "created_at": "2026-04-14T00:51:32Z",
       "profit_potential": {
         "score": 6,
         "reasons": [
-          "High stars (498516)",
+          "High stars (499520)",
           "Solves concrete problem",
           "Actively maintained"
         ],
@@ -47,7 +47,7 @@
         {
           "type": "video",
           "title": "This rea Project is INSANE (GitHub Trending)",
-          "description": "Showcasing rea - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari. This project has 498516 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+          "description": "Showcasing rea - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari. This project has 499520 stars and is trending on GitHub. Let me show you why it's worth your attention.",
           "format": "showcase/review",
           "duration_estimate": "5-8 minutes",
           "monetization": [
@@ -67,11 +67,11 @@
           ]
         }
       ],
-      "timestamp": "2026-12-14T02:49:12.585378"
+      "timestamp": "2026-12-14T23:45:04.397192"
     },
     "status": "listed",
     "listing_url": null,
-    "created_at": "2026-12-14T02:49:13.394848",
+    "created_at": "2026-12-14T23:45:05.808596",
     "files_directory": "products/product_13"
   },
   {
@@ -88,13 +88,13 @@
       "full_name": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-      "stars": 396130,
+      "stars": 396185,
       "language": "TypeScript",
       "created_at": "2025-11-24T10:16:47Z",
       "profit_potential": {
         "score": 6,
         "reasons": [
-          "High stars (396130)",
+          "High stars (396185)",
           "Solves concrete problem",
           "Actively maintained"
         ],
@@ -122,7 +122,7 @@
         {
           "type": "video",
           "title": "This openclaw Project is INSANE (GitHub Trending)",
-          "description": "Showcasing openclaw - The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e . This project has 396130 stars and is trending on GitHub. Let me show you why it's worth your attention.",
+          "description": "Showcasing openclaw - The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e . This project has 396185 stars and is trending on GitHub. Let me show you why it's worth your attention.",
           "format": "showcase/review",
           "duration_estimate": "5-8 minutes",
           "monetization": [
@@ -142,11 +142,11 @@
           ]
         }
       ],
-      "timestamp": "2026-12-14T02:49:12.585397"
+      "timestamp": "2026-12-14T23:45:04.397218"
     },
     "status": "listed",
     "listing_url": null,
-    "created_at": "2026-12-14T02:49:13.395046",
+    "created_at": "2026-12-14T23:45:05.808912",
     "files_directory": "products/product_14"
   }
 ]
